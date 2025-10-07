@@ -1,0 +1,7 @@
+{
+  "name": "app3vistas",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
